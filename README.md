@@ -1,0 +1,2 @@
+# AI-Chatbot-Integration-Webhook-Automation-Using-n8n
+Built a chatbot integration using n8n webhooks to receive messages and fetch data from the chatbot. The workflow processes incoming requests and retrieves relevant information through connected services. This personal project demonstrates webhook handling, chatbot integration, data retrieval, and workflow automation using n8n in a simple workflow.
